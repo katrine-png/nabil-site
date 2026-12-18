@@ -1,0 +1,3 @@
+# Keep project notes and source assets private, serve only the site itself
+RedirectMatch 404 ^/(docs|\.git)(/|$)
+Options -Indexes
